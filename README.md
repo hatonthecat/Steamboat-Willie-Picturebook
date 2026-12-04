@@ -21,3 +21,11 @@ The ink is from a budget laser printer. It is using a toner save mode, and using
 Ebooks. Certainly an e-reader can support a large library of ebooks, so there isn't always a need for a printed copy. I have both a Nook and a 2019 Kindle, and my Kindle just got a firmware update. It only allows me to upload files through email (which it assigned). Whereas before I could use a USB cable, the new firmware disallows that. It's best not to update the firmware unless one needs to use it for another service/book. The functionality is reduced. This of course isn't a reason to print hundreds of novels, but portability is important, and these books are small enough to fit in a pocket. 
 
 A remastered version of Steamboat Willie was released on Youtube in 2024: https://www.youtube.com/watch?v=I5pG1wbRKOg It is far more impressive than a picturebook, however one benefit of a book is that it requires no power or internet. The same could be said of a cantata, and other activities. 
+
+Cross-Reference Table
+--
+
+A very handy index, regardless of what you're printing in 60 pages. ("Picture Page" can/should also be written as "Picture #." There's a set of two on each page except for the cover, so at the time, I called them pages, even though they are not technically pages in this print)
+
+<img width="575" height="554" alt="Screenshot_20261204_122949" src="https://github.com/user-attachments/assets/3253ab3f-a6dc-476e-9ef0-d53278b3d8c5" />
+
